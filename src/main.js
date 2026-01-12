@@ -16,7 +16,7 @@ const wins = [
 
 let boardCells = [];
 
-function initApp() {
+function init() {
     const app = document.getElementById('app');
 
     const header = document.createElement('header');
@@ -107,4 +107,4 @@ function restartGame() {
     });
 }
 
-document.addEventListener('DOMContentLoaded', initApp);
+document.addEventListener('DOMContentLoaded', init);
